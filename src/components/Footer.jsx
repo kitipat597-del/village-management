@@ -8,7 +8,7 @@ export default function Footer() {
         <div>
           <div className="flex items-center gap-3">
             <div className="flex h-11 w-11 items-center justify-center rounded-md bg-navy-800">
-            <img src="/Logo-VMbw1.png" alt="Logo" className="h-10" />
+            <span className="font-serif text-xl font-bold text-gold-500">V</span>
             </div>
             <div className="leading-tight">
               <p className="font-serif text-base font-bold text-white">วิลเลจ แมนเนจเม้นท์</p>
