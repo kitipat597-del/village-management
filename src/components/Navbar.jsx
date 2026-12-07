@@ -23,8 +23,8 @@ export default function Navbar({ darkMode, toggleDarkMode }) {
     <header className="sticky top-0 z-50 border-b border-navy-100/60 bg-white/90 backdrop-blur dark:border-navy-800 dark:bg-navy-950/90">
       <nav className="section flex h-20 items-center justify-between">
         <NavLink to="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
-          <div className="flex h-11 w-11 items-center justify-center rounded-md bg-navy-900 dark:bg-navy-800">
-            <img src="/Logo-VMbw.png" alt="Logo" className="h-10" />
+          <div className="flex items-center justify-center">
+            <img src="/Logo-VMbw.png" alt="Logo" className="h-14" />
           </div>
           <div className="leading-tight">
             <p className="font-serif text-base font-bold text-navy-900 dark:text-white">
