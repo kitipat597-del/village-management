@@ -7,8 +7,8 @@ export default function Footer() {
       <div className="section grid grid-cols-1 gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-md bg-navy-800">
-              <img src="/src/Logo-VMbw.png" alt="Logo" className="h-10" />
+            <div className="flex items-center justify-center">
+            <img src="/Logo-VMbw.png" alt="Logo" className="h-22" />
             </div>
             <div className="leading-tight">
               <p className="font-serif text-base font-bold text-white">วิลเลจ แมนเนจเม้นท์</p>
